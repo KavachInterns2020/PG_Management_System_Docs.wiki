@@ -20,3 +20,6 @@
 * **Notify** : Can be used by the admin to notify students about any event to the students or to a particular student based on requirement.
 * **Analytics Dashboard** : To see net profit or loss, customer satisfaction, spending analytics and other such required information.
 * **Discounts** : Offer discounts if fee paid in advance or when they refer the PG and successfully get more users to join the PG. 
+
+**sources**:
+[pg zone](https://pgzone.in/)
