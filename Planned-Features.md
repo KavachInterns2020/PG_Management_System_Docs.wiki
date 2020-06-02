@@ -7,7 +7,7 @@
 * **Add/Update Room** :can be used to add or remove a room at a particular room
 * **Add/Update Beds**: can be used to update the number of beds in particular room at a given floor.
 * **Room Type** : Used to show the configuration of various types of rooms available in the PG.
-* **Student dashboard** : Can be used by the student to update his profile like phone number, parents phone number etc.
+* **Tenant dashboard** : Can be used by the student to update his profile like phone number, parents phone number etc.
 * **Manage Tenants** : Shows the list of all the tenants available along with their details in a tabular form.
 *  **Pay Rent** : Can be used by tenants to pay the Rent online. The admin will also be allowed to update any offline collections of rent also.
 * **Reminders** : The app can notify the tenants to pay rent on time or we could add a fine so that they pay on time.
