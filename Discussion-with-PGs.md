@@ -14,9 +14,9 @@ I told that we would provide a demo on how to use and that we would always be av
 ## Akshay's discussions
 I spoke to 2 PGs.
 
-1. sristi kunj Boys pG-KSR Layout
+1. Sristi kunj Boys PG-KSR Layout
 
-2. 10th planent Boys -KSR Layout
+2. 10th planent BoysPG -KSR Layout
 
 ### What they want?
 **How feasible is it?**  
