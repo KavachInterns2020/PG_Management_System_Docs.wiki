@@ -10,3 +10,16 @@ They seemed to be satisfied when I told them they could get reports of how they 
 They want at least a month for free to try. If not they are ready to pay a very negligible cost initially. If it actually helps them, they wouldn't mind paying for it.
 **Their managers don't know how to use computers or smartphones**  
 I told that we would provide a demo on how to use and that we would always be available if they had any issues.
+
+## Akshay's discussions
+I spoke to 2 PGs.
+1.sristi kunj Boys pG-KSR Layout
+2.10th planent Boys -KSR Layout
+
+### What they want?
+**How feasible is it?**  
+Both the owners were very spectcal about the technology as thay haven't used it before
+**Concerns regarding online Transacation**
+The owners expressed their concern about the online transactions which may lead to fraudent activites if not managed well
+
+
