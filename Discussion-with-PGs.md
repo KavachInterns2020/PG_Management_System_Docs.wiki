@@ -21,7 +21,9 @@ I spoke to 2 PGs.
 ### What they want?
 **How feasible is it?**  
 Both the owners were very spectcal about the technology as thay haven't used it before
+
 **Concerns regarding online Transacation**
+
 The owners expressed their concern about the online transactions which may lead to fraudent activites if not managed well
 
 
